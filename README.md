@@ -3,7 +3,7 @@
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,50:2563EB,100:06B6D4&text=Sander%20Yaz%C4%B1c%C4%B1o%C4%9Flu&fontColor=FFFFFF&fontSize=38&fontAlignY=35&desc=Senior%20Full%20Stack%20Developer%20%E2%80%A2%20Open%20Source%20Contributor&descSize=16&descAlignY=61&animation=fadeIn&section=header"
+    src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,50:2563EB,100:06B6D4&text=Sander%20Yaz%C4%B1c%C4%B1o%C4%9Flu&fontColor=FFFFFF&fontSize=38&fontAlignY=35&desc=Senior%20Full%20Stack%20Developer%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Node.js&descSize=16&descAlignY=61&animation=fadeIn&section=header"
     alt="Sander Yazıcıoğlu"
   />
 </p>
